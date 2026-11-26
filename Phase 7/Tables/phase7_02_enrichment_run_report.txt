@@ -1,0 +1,25 @@
+PHASE 7.02 — PATHWAY ENRICHMENT ANALYSIS
+========================================
+Input gene-level rows: 783280
+Primary CD8 populations: 8
+Population-contrast comparisons: 80
+Ranked gene entries: 783280
+Ranked-gene coverage records: 240
+GSEA result rows: 301590
+FDR-significant GSEA rows: 6809
+GSEA errors: 0
+ORA result rows with overlap: 195512
+FDR-significant ORA rows: 1529
+ORA comparison-direction-library runs: 480
+
+GSEA ranking: signed moderated t-statistic.
+ORA universe: genes tested in the corresponding population-contrast.
+ORA directions: up in first state and down in first state, tested separately.
+GSEA FDR: adjusted within each population-contrast-library analysis.
+ORA FDR: adjusted within each population-contrast-direction-library analysis.
+Positive NES: enrichment toward the first state in the contrast.
+Negative NES: enrichment toward the second state in the contrast.
+Clinical states are categorical groups; no temporal progression is assumed.
+
+MSigDB version(s): 2026.1.Hs
+Final RDS: results/rds_objects/phase7_final_enrichment_analysis.rds

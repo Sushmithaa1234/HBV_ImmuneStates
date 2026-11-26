@@ -1,0 +1,47 @@
+PHASE 7.01 — DIFFERENTIAL EXPRESSION RESULTS AUDIT
+=================================================
+
+Gene-level result rows: 783280
+Primary CD8 populations: 8
+Clinical contrasts: 10
+Population-contrast combinations: 80
+
+MODEL DIAGNOSTICS
+Models: 8
+Error-free models: 8
+Retained donors, minimum: 14
+Retained donors, maximum: 20
+
+RESULT INTEGRITY
+Duplicate gene keys: 0
+Missing required values: 0
+Invalid statistical values: 0
+Summary reconciliation failures: 0
+
+SIGNIFICANCE
+FDR < 0.05: 37076
+FDR < 0.01: 19857
+
+CLUSTER 2 NL VS IA DONOR CHECK
+Genes checked: 10
+Directionally concordant genes: 10 / 10
+
+AUDIT CHECKLIST
+Eight expected primary populations: PASS
+Ten expected clinical contrasts: PASS
+All 80 population-contrast combinations present: PASS
+No duplicate gene/population/contrast keys: PASS
+No missing values in required gene-result fields: PASS
+No nonfinite or out-of-range statistical values: PASS
+Reported summary reconciles with gene-level results: PASS
+All eight models are error-free: PASS
+All model formulas include Clinical_State: PASS
+Cluster 2 donor IDs map to sample metadata: PASS
+Top-ten Cluster 2 directions agree with Phase 6 logFC: PASS
+
+OVERALL AUDIT: PASS
+
+LIMITATION:
+This script audits exported Phase 6 results and the stored donor-level
+aggregated estimates. It does not refit the Phase 6 models or independently
+reprocess the original GEO single-cell data.

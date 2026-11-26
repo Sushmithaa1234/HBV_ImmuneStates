@@ -1,0 +1,12 @@
+Check,Passed
+Eight expected primary populations,TRUE
+Ten expected clinical contrasts,TRUE
+All 80 population-contrast combinations present,TRUE
+No duplicate gene/population/contrast keys,TRUE
+No missing values in required gene-result fields,TRUE
+No nonfinite or out-of-range statistical values,TRUE
+Reported summary reconciles with gene-level results,TRUE
+All eight models are error-free,TRUE
+All model formulas include Clinical_State,TRUE
+Cluster 2 donor IDs map to sample metadata,TRUE
+Top-ten Cluster 2 directions agree with Phase 6 logFC,TRUE

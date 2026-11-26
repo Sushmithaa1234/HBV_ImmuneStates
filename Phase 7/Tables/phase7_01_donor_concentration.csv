@@ -1,0 +1,9 @@
+Population_ID,Total_Cells,Largest_Donor_Fraction,Minimum_State_Donors,Donors_10plus,AC,AR,IA,IT,NL,Donor_Concentration
+CD8_Cluster_1,6100,0.77,3,18,3,3,5,4,3,Strong
+CD8_Cluster_2,5632,0.658380682,2,20,2,2,4,6,6,Moderate
+CD8_Cluster_8,1530,0.425490196,2,15,2,2,4,4,3,Low
+CD8_Cluster_5,3106,0.271732131,2,14,2,2,4,4,2,Low
+CD8_Cluster_11,958,0.223382046,2,15,2,2,4,5,2,Low
+CD8_Cluster_3,3545,0.161636107,3,20,3,3,4,5,5,Low
+CD8_Cluster_0,8765,0.140330861,2,18,2,2,4,5,5,Low
+CD8_Cluster_6,1942,0.131822863,2,18,2,2,4,5,5,Low

@@ -1,0 +1,4 @@
+Library,Collection,Subcollection,N_Pathways,N_Gene_Mappings,MSigDB_Version
+Hallmark,H,,50,7322,2026.1.Hs
+Reactome,C2,CP:REACTOME,1839,102437,2026.1.Hs
+GO_Biological_Process,C5,GO:BP,7538,621035,2026.1.Hs

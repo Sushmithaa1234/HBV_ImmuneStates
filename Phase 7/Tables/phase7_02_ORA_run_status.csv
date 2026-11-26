@@ -1,0 +1,481 @@
+Population_ID,Contrast,Direction,Library,N_Significant_Genes,Status,N_Pathways_Tested
+CD8_Cluster_0,AR_vs_AC,Up_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,AR_vs_AC,Up_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,AR_vs_AC,Up_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,AR_vs_AC,Down_in_first_state,Hallmark,31,Run,48
+CD8_Cluster_0,AR_vs_AC,Down_in_first_state,Reactome,31,Run,1092
+CD8_Cluster_0,AR_vs_AC,Down_in_first_state,GO_Biological_Process,31,Run,3779
+CD8_Cluster_0,IA_vs_AC,Up_in_first_state,Hallmark,90,Run,48
+CD8_Cluster_0,IA_vs_AC,Up_in_first_state,Reactome,90,Run,1092
+CD8_Cluster_0,IA_vs_AC,Up_in_first_state,GO_Biological_Process,90,Run,3779
+CD8_Cluster_0,IA_vs_AC,Down_in_first_state,Hallmark,100,Run,48
+CD8_Cluster_0,IA_vs_AC,Down_in_first_state,Reactome,100,Run,1092
+CD8_Cluster_0,IA_vs_AC,Down_in_first_state,GO_Biological_Process,100,Run,3779
+CD8_Cluster_0,IA_vs_AR,Up_in_first_state,Hallmark,113,Run,48
+CD8_Cluster_0,IA_vs_AR,Up_in_first_state,Reactome,113,Run,1092
+CD8_Cluster_0,IA_vs_AR,Up_in_first_state,GO_Biological_Process,113,Run,3779
+CD8_Cluster_0,IA_vs_AR,Down_in_first_state,Hallmark,14,Run,48
+CD8_Cluster_0,IA_vs_AR,Down_in_first_state,Reactome,14,Run,1092
+CD8_Cluster_0,IA_vs_AR,Down_in_first_state,GO_Biological_Process,14,Run,3779
+CD8_Cluster_0,IT_vs_AC,Up_in_first_state,Hallmark,5,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,IT_vs_AC,Up_in_first_state,Reactome,5,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,IT_vs_AC,Up_in_first_state,GO_Biological_Process,5,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,IT_vs_AC,Down_in_first_state,Hallmark,3,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,IT_vs_AC,Down_in_first_state,Reactome,3,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,IT_vs_AC,Down_in_first_state,GO_Biological_Process,3,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,IT_vs_AR,Up_in_first_state,Hallmark,76,Run,48
+CD8_Cluster_0,IT_vs_AR,Up_in_first_state,Reactome,76,Run,1092
+CD8_Cluster_0,IT_vs_AR,Up_in_first_state,GO_Biological_Process,76,Run,3779
+CD8_Cluster_0,IT_vs_AR,Down_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,IT_vs_AR,Down_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,IT_vs_AR,Down_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,IT_vs_IA,Up_in_first_state,Hallmark,77,Run,48
+CD8_Cluster_0,IT_vs_IA,Up_in_first_state,Reactome,77,Run,1092
+CD8_Cluster_0,IT_vs_IA,Up_in_first_state,GO_Biological_Process,77,Run,3779
+CD8_Cluster_0,IT_vs_IA,Down_in_first_state,Hallmark,33,Run,48
+CD8_Cluster_0,IT_vs_IA,Down_in_first_state,Reactome,33,Run,1092
+CD8_Cluster_0,IT_vs_IA,Down_in_first_state,GO_Biological_Process,33,Run,3779
+CD8_Cluster_0,NL_vs_AC,Up_in_first_state,Hallmark,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,NL_vs_AC,Up_in_first_state,Reactome,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,NL_vs_AC,Up_in_first_state,GO_Biological_Process,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,NL_vs_AC,Down_in_first_state,Hallmark,136,Run,48
+CD8_Cluster_0,NL_vs_AC,Down_in_first_state,Reactome,136,Run,1092
+CD8_Cluster_0,NL_vs_AC,Down_in_first_state,GO_Biological_Process,136,Run,3779
+CD8_Cluster_0,NL_vs_AR,Up_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,NL_vs_AR,Up_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,NL_vs_AR,Up_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,NL_vs_AR,Down_in_first_state,Hallmark,55,Run,48
+CD8_Cluster_0,NL_vs_AR,Down_in_first_state,Reactome,55,Run,1092
+CD8_Cluster_0,NL_vs_AR,Down_in_first_state,GO_Biological_Process,55,Run,3779
+CD8_Cluster_0,NL_vs_IA,Up_in_first_state,Hallmark,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,NL_vs_IA,Up_in_first_state,Reactome,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,NL_vs_IA,Up_in_first_state,GO_Biological_Process,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,NL_vs_IA,Down_in_first_state,Hallmark,1394,Run,48
+CD8_Cluster_0,NL_vs_IA,Down_in_first_state,Reactome,1394,Run,1092
+CD8_Cluster_0,NL_vs_IA,Down_in_first_state,GO_Biological_Process,1394,Run,3779
+CD8_Cluster_0,NL_vs_IT,Up_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,NL_vs_IT,Up_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,NL_vs_IT,Up_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_0,NL_vs_IT,Down_in_first_state,Hallmark,635,Run,48
+CD8_Cluster_0,NL_vs_IT,Down_in_first_state,Reactome,635,Run,1092
+CD8_Cluster_0,NL_vs_IT,Down_in_first_state,GO_Biological_Process,635,Run,3779
+CD8_Cluster_1,AR_vs_AC,Up_in_first_state,Hallmark,1092,Run,47
+CD8_Cluster_1,AR_vs_AC,Up_in_first_state,Reactome,1092,Run,1032
+CD8_Cluster_1,AR_vs_AC,Up_in_first_state,GO_Biological_Process,1092,Run,3527
+CD8_Cluster_1,AR_vs_AC,Down_in_first_state,Hallmark,24,Run,47
+CD8_Cluster_1,AR_vs_AC,Down_in_first_state,Reactome,24,Run,1032
+CD8_Cluster_1,AR_vs_AC,Down_in_first_state,GO_Biological_Process,24,Run,3527
+CD8_Cluster_1,IA_vs_AC,Up_in_first_state,Hallmark,54,Run,47
+CD8_Cluster_1,IA_vs_AC,Up_in_first_state,Reactome,54,Run,1032
+CD8_Cluster_1,IA_vs_AC,Up_in_first_state,GO_Biological_Process,54,Run,3527
+CD8_Cluster_1,IA_vs_AC,Down_in_first_state,Hallmark,777,Run,47
+CD8_Cluster_1,IA_vs_AC,Down_in_first_state,Reactome,777,Run,1032
+CD8_Cluster_1,IA_vs_AC,Down_in_first_state,GO_Biological_Process,777,Run,3527
+CD8_Cluster_1,IA_vs_AR,Up_in_first_state,Hallmark,12,Run,47
+CD8_Cluster_1,IA_vs_AR,Up_in_first_state,Reactome,12,Run,1032
+CD8_Cluster_1,IA_vs_AR,Up_in_first_state,GO_Biological_Process,12,Run,3527
+CD8_Cluster_1,IA_vs_AR,Down_in_first_state,Hallmark,1688,Run,47
+CD8_Cluster_1,IA_vs_AR,Down_in_first_state,Reactome,1688,Run,1032
+CD8_Cluster_1,IA_vs_AR,Down_in_first_state,GO_Biological_Process,1688,Run,3527
+CD8_Cluster_1,IT_vs_AC,Up_in_first_state,Hallmark,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,IT_vs_AC,Up_in_first_state,Reactome,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,IT_vs_AC,Up_in_first_state,GO_Biological_Process,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,IT_vs_AC,Down_in_first_state,Hallmark,466,Run,47
+CD8_Cluster_1,IT_vs_AC,Down_in_first_state,Reactome,466,Run,1032
+CD8_Cluster_1,IT_vs_AC,Down_in_first_state,GO_Biological_Process,466,Run,3527
+CD8_Cluster_1,IT_vs_AR,Up_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,IT_vs_AR,Up_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,IT_vs_AR,Up_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,IT_vs_AR,Down_in_first_state,Hallmark,1681,Run,47
+CD8_Cluster_1,IT_vs_AR,Down_in_first_state,Reactome,1681,Run,1032
+CD8_Cluster_1,IT_vs_AR,Down_in_first_state,GO_Biological_Process,1681,Run,3527
+CD8_Cluster_1,IT_vs_IA,Up_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,IT_vs_IA,Up_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,IT_vs_IA,Up_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,IT_vs_IA,Down_in_first_state,Hallmark,238,Run,47
+CD8_Cluster_1,IT_vs_IA,Down_in_first_state,Reactome,238,Run,1032
+CD8_Cluster_1,IT_vs_IA,Down_in_first_state,GO_Biological_Process,238,Run,3527
+CD8_Cluster_1,NL_vs_AC,Up_in_first_state,Hallmark,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_AC,Up_in_first_state,Reactome,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_AC,Up_in_first_state,GO_Biological_Process,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_AC,Down_in_first_state,Hallmark,509,Run,47
+CD8_Cluster_1,NL_vs_AC,Down_in_first_state,Reactome,509,Run,1032
+CD8_Cluster_1,NL_vs_AC,Down_in_first_state,GO_Biological_Process,509,Run,3527
+CD8_Cluster_1,NL_vs_AR,Up_in_first_state,Hallmark,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_AR,Up_in_first_state,Reactome,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_AR,Up_in_first_state,GO_Biological_Process,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_AR,Down_in_first_state,Hallmark,1458,Run,47
+CD8_Cluster_1,NL_vs_AR,Down_in_first_state,Reactome,1458,Run,1032
+CD8_Cluster_1,NL_vs_AR,Down_in_first_state,GO_Biological_Process,1458,Run,3527
+CD8_Cluster_1,NL_vs_IA,Up_in_first_state,Hallmark,5,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_IA,Up_in_first_state,Reactome,5,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_IA,Up_in_first_state,GO_Biological_Process,5,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_IA,Down_in_first_state,Hallmark,246,Run,47
+CD8_Cluster_1,NL_vs_IA,Down_in_first_state,Reactome,246,Run,1032
+CD8_Cluster_1,NL_vs_IA,Down_in_first_state,GO_Biological_Process,246,Run,3527
+CD8_Cluster_1,NL_vs_IT,Up_in_first_state,Hallmark,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_IT,Up_in_first_state,Reactome,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_IT,Up_in_first_state,GO_Biological_Process,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_IT,Down_in_first_state,Hallmark,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_IT,Down_in_first_state,Reactome,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_1,NL_vs_IT,Down_in_first_state,GO_Biological_Process,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,AR_vs_AC,Up_in_first_state,Hallmark,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,AR_vs_AC,Up_in_first_state,Reactome,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,AR_vs_AC,Up_in_first_state,GO_Biological_Process,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,AR_vs_AC,Down_in_first_state,Hallmark,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,AR_vs_AC,Down_in_first_state,Reactome,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,AR_vs_AC,Down_in_first_state,GO_Biological_Process,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IA_vs_AC,Up_in_first_state,Hallmark,69,Run,48
+CD8_Cluster_11,IA_vs_AC,Up_in_first_state,Reactome,69,Run,1078
+CD8_Cluster_11,IA_vs_AC,Up_in_first_state,GO_Biological_Process,69,Run,3735
+CD8_Cluster_11,IA_vs_AC,Down_in_first_state,Hallmark,9,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IA_vs_AC,Down_in_first_state,Reactome,9,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IA_vs_AC,Down_in_first_state,GO_Biological_Process,9,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IA_vs_AR,Up_in_first_state,Hallmark,51,Run,48
+CD8_Cluster_11,IA_vs_AR,Up_in_first_state,Reactome,51,Run,1078
+CD8_Cluster_11,IA_vs_AR,Up_in_first_state,GO_Biological_Process,51,Run,3735
+CD8_Cluster_11,IA_vs_AR,Down_in_first_state,Hallmark,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IA_vs_AR,Down_in_first_state,Reactome,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IA_vs_AR,Down_in_first_state,GO_Biological_Process,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IT_vs_AC,Up_in_first_state,Hallmark,5,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IT_vs_AC,Up_in_first_state,Reactome,5,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IT_vs_AC,Up_in_first_state,GO_Biological_Process,5,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IT_vs_AC,Down_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IT_vs_AC,Down_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IT_vs_AC,Down_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IT_vs_AR,Up_in_first_state,Hallmark,23,Run,48
+CD8_Cluster_11,IT_vs_AR,Up_in_first_state,Reactome,23,Run,1078
+CD8_Cluster_11,IT_vs_AR,Up_in_first_state,GO_Biological_Process,23,Run,3735
+CD8_Cluster_11,IT_vs_AR,Down_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IT_vs_AR,Down_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IT_vs_AR,Down_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,IT_vs_IA,Up_in_first_state,Hallmark,27,Run,48
+CD8_Cluster_11,IT_vs_IA,Up_in_first_state,Reactome,27,Run,1078
+CD8_Cluster_11,IT_vs_IA,Up_in_first_state,GO_Biological_Process,27,Run,3735
+CD8_Cluster_11,IT_vs_IA,Down_in_first_state,Hallmark,36,Run,48
+CD8_Cluster_11,IT_vs_IA,Down_in_first_state,Reactome,36,Run,1078
+CD8_Cluster_11,IT_vs_IA,Down_in_first_state,GO_Biological_Process,36,Run,3735
+CD8_Cluster_11,NL_vs_AC,Up_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_AC,Up_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_AC,Up_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_AC,Down_in_first_state,Hallmark,6,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_AC,Down_in_first_state,Reactome,6,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_AC,Down_in_first_state,GO_Biological_Process,6,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_AR,Up_in_first_state,Hallmark,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_AR,Up_in_first_state,Reactome,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_AR,Up_in_first_state,GO_Biological_Process,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_AR,Down_in_first_state,Hallmark,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_AR,Down_in_first_state,Reactome,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_AR,Down_in_first_state,GO_Biological_Process,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_IA,Up_in_first_state,Hallmark,28,Run,48
+CD8_Cluster_11,NL_vs_IA,Up_in_first_state,Reactome,28,Run,1078
+CD8_Cluster_11,NL_vs_IA,Up_in_first_state,GO_Biological_Process,28,Run,3735
+CD8_Cluster_11,NL_vs_IA,Down_in_first_state,Hallmark,652,Run,48
+CD8_Cluster_11,NL_vs_IA,Down_in_first_state,Reactome,652,Run,1078
+CD8_Cluster_11,NL_vs_IA,Down_in_first_state,GO_Biological_Process,652,Run,3735
+CD8_Cluster_11,NL_vs_IT,Up_in_first_state,Hallmark,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_IT,Up_in_first_state,Reactome,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_IT,Up_in_first_state,GO_Biological_Process,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_11,NL_vs_IT,Down_in_first_state,Hallmark,226,Run,48
+CD8_Cluster_11,NL_vs_IT,Down_in_first_state,Reactome,226,Run,1078
+CD8_Cluster_11,NL_vs_IT,Down_in_first_state,GO_Biological_Process,226,Run,3735
+CD8_Cluster_2,AR_vs_AC,Up_in_first_state,Hallmark,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,AR_vs_AC,Up_in_first_state,Reactome,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,AR_vs_AC,Up_in_first_state,GO_Biological_Process,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,AR_vs_AC,Down_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,AR_vs_AC,Down_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,AR_vs_AC,Down_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IA_vs_AC,Up_in_first_state,Hallmark,1538,Run,48
+CD8_Cluster_2,IA_vs_AC,Up_in_first_state,Reactome,1538,Run,1046
+CD8_Cluster_2,IA_vs_AC,Up_in_first_state,GO_Biological_Process,1538,Run,3527
+CD8_Cluster_2,IA_vs_AC,Down_in_first_state,Hallmark,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IA_vs_AC,Down_in_first_state,Reactome,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IA_vs_AC,Down_in_first_state,GO_Biological_Process,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IA_vs_AR,Up_in_first_state,Hallmark,453,Run,48
+CD8_Cluster_2,IA_vs_AR,Up_in_first_state,Reactome,453,Run,1046
+CD8_Cluster_2,IA_vs_AR,Up_in_first_state,GO_Biological_Process,453,Run,3527
+CD8_Cluster_2,IA_vs_AR,Down_in_first_state,Hallmark,8,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IA_vs_AR,Down_in_first_state,Reactome,8,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IA_vs_AR,Down_in_first_state,GO_Biological_Process,8,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IT_vs_AC,Up_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IT_vs_AC,Up_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IT_vs_AC,Up_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IT_vs_AC,Down_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IT_vs_AC,Down_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IT_vs_AC,Down_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IT_vs_AR,Up_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IT_vs_AR,Up_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IT_vs_AR,Up_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,IT_vs_AR,Down_in_first_state,Hallmark,29,Run,48
+CD8_Cluster_2,IT_vs_AR,Down_in_first_state,Reactome,29,Run,1046
+CD8_Cluster_2,IT_vs_AR,Down_in_first_state,GO_Biological_Process,29,Run,3527
+CD8_Cluster_2,IT_vs_IA,Up_in_first_state,Hallmark,20,Run,48
+CD8_Cluster_2,IT_vs_IA,Up_in_first_state,Reactome,20,Run,1046
+CD8_Cluster_2,IT_vs_IA,Up_in_first_state,GO_Biological_Process,20,Run,3527
+CD8_Cluster_2,IT_vs_IA,Down_in_first_state,Hallmark,4342,Run,48
+CD8_Cluster_2,IT_vs_IA,Down_in_first_state,Reactome,4342,Run,1046
+CD8_Cluster_2,IT_vs_IA,Down_in_first_state,GO_Biological_Process,4342,Run,3527
+CD8_Cluster_2,NL_vs_AC,Up_in_first_state,Hallmark,73,Run,48
+CD8_Cluster_2,NL_vs_AC,Up_in_first_state,Reactome,73,Run,1046
+CD8_Cluster_2,NL_vs_AC,Up_in_first_state,GO_Biological_Process,73,Run,3527
+CD8_Cluster_2,NL_vs_AC,Down_in_first_state,Hallmark,3,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,NL_vs_AC,Down_in_first_state,Reactome,3,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,NL_vs_AC,Down_in_first_state,GO_Biological_Process,3,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,NL_vs_AR,Up_in_first_state,Hallmark,15,Run,48
+CD8_Cluster_2,NL_vs_AR,Up_in_first_state,Reactome,15,Run,1046
+CD8_Cluster_2,NL_vs_AR,Up_in_first_state,GO_Biological_Process,15,Run,3527
+CD8_Cluster_2,NL_vs_AR,Down_in_first_state,Hallmark,9,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,NL_vs_AR,Down_in_first_state,Reactome,9,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,NL_vs_AR,Down_in_first_state,GO_Biological_Process,9,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,NL_vs_IA,Up_in_first_state,Hallmark,258,Run,48
+CD8_Cluster_2,NL_vs_IA,Up_in_first_state,Reactome,258,Run,1046
+CD8_Cluster_2,NL_vs_IA,Up_in_first_state,GO_Biological_Process,258,Run,3527
+CD8_Cluster_2,NL_vs_IA,Down_in_first_state,Hallmark,4738,Run,48
+CD8_Cluster_2,NL_vs_IA,Down_in_first_state,Reactome,4738,Run,1046
+CD8_Cluster_2,NL_vs_IA,Down_in_first_state,GO_Biological_Process,4738,Run,3527
+CD8_Cluster_2,NL_vs_IT,Up_in_first_state,Hallmark,531,Run,48
+CD8_Cluster_2,NL_vs_IT,Up_in_first_state,Reactome,531,Run,1046
+CD8_Cluster_2,NL_vs_IT,Up_in_first_state,GO_Biological_Process,531,Run,3527
+CD8_Cluster_2,NL_vs_IT,Down_in_first_state,Hallmark,9,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,NL_vs_IT,Down_in_first_state,Reactome,9,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_2,NL_vs_IT,Down_in_first_state,GO_Biological_Process,9,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,AR_vs_AC,Up_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,AR_vs_AC,Up_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,AR_vs_AC,Up_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,AR_vs_AC,Down_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,AR_vs_AC,Down_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,AR_vs_AC,Down_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IA_vs_AC,Up_in_first_state,Hallmark,848,Run,49
+CD8_Cluster_3,IA_vs_AC,Up_in_first_state,Reactome,848,Run,1101
+CD8_Cluster_3,IA_vs_AC,Up_in_first_state,GO_Biological_Process,848,Run,3825
+CD8_Cluster_3,IA_vs_AC,Down_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IA_vs_AC,Down_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IA_vs_AC,Down_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IA_vs_AR,Up_in_first_state,Hallmark,153,Run,49
+CD8_Cluster_3,IA_vs_AR,Up_in_first_state,Reactome,153,Run,1101
+CD8_Cluster_3,IA_vs_AR,Up_in_first_state,GO_Biological_Process,153,Run,3825
+CD8_Cluster_3,IA_vs_AR,Down_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IA_vs_AR,Down_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IA_vs_AR,Down_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IT_vs_AC,Up_in_first_state,Hallmark,18,Run,49
+CD8_Cluster_3,IT_vs_AC,Up_in_first_state,Reactome,18,Run,1101
+CD8_Cluster_3,IT_vs_AC,Up_in_first_state,GO_Biological_Process,18,Run,3825
+CD8_Cluster_3,IT_vs_AC,Down_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IT_vs_AC,Down_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IT_vs_AC,Down_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IT_vs_AR,Up_in_first_state,Hallmark,42,Run,49
+CD8_Cluster_3,IT_vs_AR,Up_in_first_state,Reactome,42,Run,1101
+CD8_Cluster_3,IT_vs_AR,Up_in_first_state,GO_Biological_Process,42,Run,3825
+CD8_Cluster_3,IT_vs_AR,Down_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IT_vs_AR,Down_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IT_vs_AR,Down_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IT_vs_IA,Up_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IT_vs_IA,Up_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IT_vs_IA,Up_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,IT_vs_IA,Down_in_first_state,Hallmark,298,Run,49
+CD8_Cluster_3,IT_vs_IA,Down_in_first_state,Reactome,298,Run,1101
+CD8_Cluster_3,IT_vs_IA,Down_in_first_state,GO_Biological_Process,298,Run,3825
+CD8_Cluster_3,NL_vs_AC,Up_in_first_state,Hallmark,27,Run,49
+CD8_Cluster_3,NL_vs_AC,Up_in_first_state,Reactome,27,Run,1101
+CD8_Cluster_3,NL_vs_AC,Up_in_first_state,GO_Biological_Process,27,Run,3825
+CD8_Cluster_3,NL_vs_AC,Down_in_first_state,Hallmark,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,NL_vs_AC,Down_in_first_state,Reactome,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,NL_vs_AC,Down_in_first_state,GO_Biological_Process,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,NL_vs_AR,Up_in_first_state,Hallmark,26,Run,49
+CD8_Cluster_3,NL_vs_AR,Up_in_first_state,Reactome,26,Run,1101
+CD8_Cluster_3,NL_vs_AR,Up_in_first_state,GO_Biological_Process,26,Run,3825
+CD8_Cluster_3,NL_vs_AR,Down_in_first_state,Hallmark,12,Run,49
+CD8_Cluster_3,NL_vs_AR,Down_in_first_state,Reactome,12,Run,1101
+CD8_Cluster_3,NL_vs_AR,Down_in_first_state,GO_Biological_Process,12,Run,3825
+CD8_Cluster_3,NL_vs_IA,Up_in_first_state,Hallmark,86,Run,49
+CD8_Cluster_3,NL_vs_IA,Up_in_first_state,Reactome,86,Run,1101
+CD8_Cluster_3,NL_vs_IA,Up_in_first_state,GO_Biological_Process,86,Run,3825
+CD8_Cluster_3,NL_vs_IA,Down_in_first_state,Hallmark,1076,Run,49
+CD8_Cluster_3,NL_vs_IA,Down_in_first_state,Reactome,1076,Run,1101
+CD8_Cluster_3,NL_vs_IA,Down_in_first_state,GO_Biological_Process,1076,Run,3825
+CD8_Cluster_3,NL_vs_IT,Up_in_first_state,Hallmark,8,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,NL_vs_IT,Up_in_first_state,Reactome,8,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,NL_vs_IT,Up_in_first_state,GO_Biological_Process,8,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_3,NL_vs_IT,Down_in_first_state,Hallmark,40,Run,49
+CD8_Cluster_3,NL_vs_IT,Down_in_first_state,Reactome,40,Run,1101
+CD8_Cluster_3,NL_vs_IT,Down_in_first_state,GO_Biological_Process,40,Run,3825
+CD8_Cluster_5,AR_vs_AC,Up_in_first_state,Hallmark,5,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,AR_vs_AC,Up_in_first_state,Reactome,5,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,AR_vs_AC,Up_in_first_state,GO_Biological_Process,5,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,AR_vs_AC,Down_in_first_state,Hallmark,13,Run,48
+CD8_Cluster_5,AR_vs_AC,Down_in_first_state,Reactome,13,Run,1088
+CD8_Cluster_5,AR_vs_AC,Down_in_first_state,GO_Biological_Process,13,Run,3749
+CD8_Cluster_5,IA_vs_AC,Up_in_first_state,Hallmark,288,Run,48
+CD8_Cluster_5,IA_vs_AC,Up_in_first_state,Reactome,288,Run,1088
+CD8_Cluster_5,IA_vs_AC,Up_in_first_state,GO_Biological_Process,288,Run,3749
+CD8_Cluster_5,IA_vs_AC,Down_in_first_state,Hallmark,35,Run,48
+CD8_Cluster_5,IA_vs_AC,Down_in_first_state,Reactome,35,Run,1088
+CD8_Cluster_5,IA_vs_AC,Down_in_first_state,GO_Biological_Process,35,Run,3749
+CD8_Cluster_5,IA_vs_AR,Up_in_first_state,Hallmark,409,Run,48
+CD8_Cluster_5,IA_vs_AR,Up_in_first_state,Reactome,409,Run,1088
+CD8_Cluster_5,IA_vs_AR,Up_in_first_state,GO_Biological_Process,409,Run,3749
+CD8_Cluster_5,IA_vs_AR,Down_in_first_state,Hallmark,35,Run,48
+CD8_Cluster_5,IA_vs_AR,Down_in_first_state,Reactome,35,Run,1088
+CD8_Cluster_5,IA_vs_AR,Down_in_first_state,GO_Biological_Process,35,Run,3749
+CD8_Cluster_5,IT_vs_AC,Up_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,IT_vs_AC,Up_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,IT_vs_AC,Up_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,IT_vs_AC,Down_in_first_state,Hallmark,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,IT_vs_AC,Down_in_first_state,Reactome,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,IT_vs_AC,Down_in_first_state,GO_Biological_Process,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,IT_vs_AR,Up_in_first_state,Hallmark,41,Run,48
+CD8_Cluster_5,IT_vs_AR,Up_in_first_state,Reactome,41,Run,1088
+CD8_Cluster_5,IT_vs_AR,Up_in_first_state,GO_Biological_Process,41,Run,3749
+CD8_Cluster_5,IT_vs_AR,Down_in_first_state,Hallmark,8,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,IT_vs_AR,Down_in_first_state,Reactome,8,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,IT_vs_AR,Down_in_first_state,GO_Biological_Process,8,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,IT_vs_IA,Up_in_first_state,Hallmark,29,Run,48
+CD8_Cluster_5,IT_vs_IA,Up_in_first_state,Reactome,29,Run,1088
+CD8_Cluster_5,IT_vs_IA,Up_in_first_state,GO_Biological_Process,29,Run,3749
+CD8_Cluster_5,IT_vs_IA,Down_in_first_state,Hallmark,714,Run,48
+CD8_Cluster_5,IT_vs_IA,Down_in_first_state,Reactome,714,Run,1088
+CD8_Cluster_5,IT_vs_IA,Down_in_first_state,GO_Biological_Process,714,Run,3749
+CD8_Cluster_5,NL_vs_AC,Up_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,NL_vs_AC,Up_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,NL_vs_AC,Up_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,NL_vs_AC,Down_in_first_state,Hallmark,104,Run,48
+CD8_Cluster_5,NL_vs_AC,Down_in_first_state,Reactome,104,Run,1088
+CD8_Cluster_5,NL_vs_AC,Down_in_first_state,GO_Biological_Process,104,Run,3749
+CD8_Cluster_5,NL_vs_AR,Up_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,NL_vs_AR,Up_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,NL_vs_AR,Up_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,NL_vs_AR,Down_in_first_state,Hallmark,292,Run,48
+CD8_Cluster_5,NL_vs_AR,Down_in_first_state,Reactome,292,Run,1088
+CD8_Cluster_5,NL_vs_AR,Down_in_first_state,GO_Biological_Process,292,Run,3749
+CD8_Cluster_5,NL_vs_IA,Up_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,NL_vs_IA,Up_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,NL_vs_IA,Up_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,NL_vs_IA,Down_in_first_state,Hallmark,2291,Run,48
+CD8_Cluster_5,NL_vs_IA,Down_in_first_state,Reactome,2291,Run,1088
+CD8_Cluster_5,NL_vs_IA,Down_in_first_state,GO_Biological_Process,2291,Run,3749
+CD8_Cluster_5,NL_vs_IT,Up_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,NL_vs_IT,Up_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,NL_vs_IT,Up_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_5,NL_vs_IT,Down_in_first_state,Hallmark,324,Run,48
+CD8_Cluster_5,NL_vs_IT,Down_in_first_state,Reactome,324,Run,1088
+CD8_Cluster_5,NL_vs_IT,Down_in_first_state,GO_Biological_Process,324,Run,3749
+CD8_Cluster_6,AR_vs_AC,Up_in_first_state,Hallmark,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,AR_vs_AC,Up_in_first_state,Reactome,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,AR_vs_AC,Up_in_first_state,GO_Biological_Process,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,AR_vs_AC,Down_in_first_state,Hallmark,31,Run,48
+CD8_Cluster_6,AR_vs_AC,Down_in_first_state,Reactome,31,Run,1070
+CD8_Cluster_6,AR_vs_AC,Down_in_first_state,GO_Biological_Process,31,Run,3662
+CD8_Cluster_6,IA_vs_AC,Up_in_first_state,Hallmark,23,Run,48
+CD8_Cluster_6,IA_vs_AC,Up_in_first_state,Reactome,23,Run,1070
+CD8_Cluster_6,IA_vs_AC,Up_in_first_state,GO_Biological_Process,23,Run,3662
+CD8_Cluster_6,IA_vs_AC,Down_in_first_state,Hallmark,266,Run,48
+CD8_Cluster_6,IA_vs_AC,Down_in_first_state,Reactome,266,Run,1070
+CD8_Cluster_6,IA_vs_AC,Down_in_first_state,GO_Biological_Process,266,Run,3662
+CD8_Cluster_6,IA_vs_AR,Up_in_first_state,Hallmark,24,Run,48
+CD8_Cluster_6,IA_vs_AR,Up_in_first_state,Reactome,24,Run,1070
+CD8_Cluster_6,IA_vs_AR,Up_in_first_state,GO_Biological_Process,24,Run,3662
+CD8_Cluster_6,IA_vs_AR,Down_in_first_state,Hallmark,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,IA_vs_AR,Down_in_first_state,Reactome,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,IA_vs_AR,Down_in_first_state,GO_Biological_Process,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,IT_vs_AC,Up_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,IT_vs_AC,Up_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,IT_vs_AC,Up_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,IT_vs_AC,Down_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,IT_vs_AC,Down_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,IT_vs_AC,Down_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,IT_vs_AR,Up_in_first_state,Hallmark,52,Run,48
+CD8_Cluster_6,IT_vs_AR,Up_in_first_state,Reactome,52,Run,1070
+CD8_Cluster_6,IT_vs_AR,Up_in_first_state,GO_Biological_Process,52,Run,3662
+CD8_Cluster_6,IT_vs_AR,Down_in_first_state,Hallmark,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,IT_vs_AR,Down_in_first_state,Reactome,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,IT_vs_AR,Down_in_first_state,GO_Biological_Process,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,IT_vs_IA,Up_in_first_state,Hallmark,132,Run,48
+CD8_Cluster_6,IT_vs_IA,Up_in_first_state,Reactome,132,Run,1070
+CD8_Cluster_6,IT_vs_IA,Up_in_first_state,GO_Biological_Process,132,Run,3662
+CD8_Cluster_6,IT_vs_IA,Down_in_first_state,Hallmark,13,Run,48
+CD8_Cluster_6,IT_vs_IA,Down_in_first_state,Reactome,13,Run,1070
+CD8_Cluster_6,IT_vs_IA,Down_in_first_state,GO_Biological_Process,13,Run,3662
+CD8_Cluster_6,NL_vs_AC,Up_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,NL_vs_AC,Up_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,NL_vs_AC,Up_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,NL_vs_AC,Down_in_first_state,Hallmark,321,Run,48
+CD8_Cluster_6,NL_vs_AC,Down_in_first_state,Reactome,321,Run,1070
+CD8_Cluster_6,NL_vs_AC,Down_in_first_state,GO_Biological_Process,321,Run,3662
+CD8_Cluster_6,NL_vs_AR,Up_in_first_state,Hallmark,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,NL_vs_AR,Up_in_first_state,Reactome,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,NL_vs_AR,Up_in_first_state,GO_Biological_Process,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,NL_vs_AR,Down_in_first_state,Hallmark,15,Run,48
+CD8_Cluster_6,NL_vs_AR,Down_in_first_state,Reactome,15,Run,1070
+CD8_Cluster_6,NL_vs_AR,Down_in_first_state,GO_Biological_Process,15,Run,3662
+CD8_Cluster_6,NL_vs_IA,Up_in_first_state,Hallmark,18,Run,48
+CD8_Cluster_6,NL_vs_IA,Up_in_first_state,Reactome,18,Run,1070
+CD8_Cluster_6,NL_vs_IA,Up_in_first_state,GO_Biological_Process,18,Run,3662
+CD8_Cluster_6,NL_vs_IA,Down_in_first_state,Hallmark,334,Run,48
+CD8_Cluster_6,NL_vs_IA,Down_in_first_state,Reactome,334,Run,1070
+CD8_Cluster_6,NL_vs_IA,Down_in_first_state,GO_Biological_Process,334,Run,3662
+CD8_Cluster_6,NL_vs_IT,Up_in_first_state,Hallmark,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,NL_vs_IT,Up_in_first_state,Reactome,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,NL_vs_IT,Up_in_first_state,GO_Biological_Process,1,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_6,NL_vs_IT,Down_in_first_state,Hallmark,405,Run,48
+CD8_Cluster_6,NL_vs_IT,Down_in_first_state,Reactome,405,Run,1070
+CD8_Cluster_6,NL_vs_IT,Down_in_first_state,GO_Biological_Process,405,Run,3662
+CD8_Cluster_8,AR_vs_AC,Up_in_first_state,Hallmark,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,AR_vs_AC,Up_in_first_state,Reactome,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,AR_vs_AC,Up_in_first_state,GO_Biological_Process,2,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,AR_vs_AC,Down_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,AR_vs_AC,Down_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,AR_vs_AC,Down_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IA_vs_AC,Up_in_first_state,Hallmark,1585,Run,49
+CD8_Cluster_8,IA_vs_AC,Up_in_first_state,Reactome,1585,Run,1081
+CD8_Cluster_8,IA_vs_AC,Up_in_first_state,GO_Biological_Process,1585,Run,3712
+CD8_Cluster_8,IA_vs_AC,Down_in_first_state,Hallmark,3,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IA_vs_AC,Down_in_first_state,Reactome,3,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IA_vs_AC,Down_in_first_state,GO_Biological_Process,3,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IA_vs_AR,Up_in_first_state,Hallmark,587,Run,49
+CD8_Cluster_8,IA_vs_AR,Up_in_first_state,Reactome,587,Run,1081
+CD8_Cluster_8,IA_vs_AR,Up_in_first_state,GO_Biological_Process,587,Run,3712
+CD8_Cluster_8,IA_vs_AR,Down_in_first_state,Hallmark,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IA_vs_AR,Down_in_first_state,Reactome,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IA_vs_AR,Down_in_first_state,GO_Biological_Process,4,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IT_vs_AC,Up_in_first_state,Hallmark,82,Run,49
+CD8_Cluster_8,IT_vs_AC,Up_in_first_state,Reactome,82,Run,1081
+CD8_Cluster_8,IT_vs_AC,Up_in_first_state,GO_Biological_Process,82,Run,3712
+CD8_Cluster_8,IT_vs_AC,Down_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IT_vs_AC,Down_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IT_vs_AC,Down_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IT_vs_AR,Up_in_first_state,Hallmark,49,Run,49
+CD8_Cluster_8,IT_vs_AR,Up_in_first_state,Reactome,49,Run,1081
+CD8_Cluster_8,IT_vs_AR,Up_in_first_state,GO_Biological_Process,49,Run,3712
+CD8_Cluster_8,IT_vs_AR,Down_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IT_vs_AR,Down_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IT_vs_AR,Down_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,IT_vs_IA,Up_in_first_state,Hallmark,20,Run,49
+CD8_Cluster_8,IT_vs_IA,Up_in_first_state,Reactome,20,Run,1081
+CD8_Cluster_8,IT_vs_IA,Up_in_first_state,GO_Biological_Process,20,Run,3712
+CD8_Cluster_8,IT_vs_IA,Down_in_first_state,Hallmark,340,Run,49
+CD8_Cluster_8,IT_vs_IA,Down_in_first_state,Reactome,340,Run,1081
+CD8_Cluster_8,IT_vs_IA,Down_in_first_state,GO_Biological_Process,340,Run,3712
+CD8_Cluster_8,NL_vs_AC,Up_in_first_state,Hallmark,39,Run,49
+CD8_Cluster_8,NL_vs_AC,Up_in_first_state,Reactome,39,Run,1081
+CD8_Cluster_8,NL_vs_AC,Up_in_first_state,GO_Biological_Process,39,Run,3712
+CD8_Cluster_8,NL_vs_AC,Down_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,NL_vs_AC,Down_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,NL_vs_AC,Down_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,NL_vs_AR,Up_in_first_state,Hallmark,10,Run,49
+CD8_Cluster_8,NL_vs_AR,Up_in_first_state,Reactome,10,Run,1081
+CD8_Cluster_8,NL_vs_AR,Up_in_first_state,GO_Biological_Process,10,Run,3712
+CD8_Cluster_8,NL_vs_AR,Down_in_first_state,Hallmark,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,NL_vs_AR,Down_in_first_state,Reactome,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,NL_vs_AR,Down_in_first_state,GO_Biological_Process,0,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,NL_vs_IA,Up_in_first_state,Hallmark,32,Run,49
+CD8_Cluster_8,NL_vs_IA,Up_in_first_state,Reactome,32,Run,1081
+CD8_Cluster_8,NL_vs_IA,Up_in_first_state,GO_Biological_Process,32,Run,3712
+CD8_Cluster_8,NL_vs_IA,Down_in_first_state,Hallmark,1154,Run,49
+CD8_Cluster_8,NL_vs_IA,Down_in_first_state,Reactome,1154,Run,1081
+CD8_Cluster_8,NL_vs_IA,Down_in_first_state,GO_Biological_Process,1154,Run,3712
+CD8_Cluster_8,NL_vs_IT,Up_in_first_state,Hallmark,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,NL_vs_IT,Up_in_first_state,Reactome,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,NL_vs_IT,Up_in_first_state,GO_Biological_Process,7,Skipped: fewer than minimum significant genes,0
+CD8_Cluster_8,NL_vs_IT,Down_in_first_state,Hallmark,48,Run,49
+CD8_Cluster_8,NL_vs_IT,Down_in_first_state,Reactome,48,Run,1081
+CD8_Cluster_8,NL_vs_IT,Down_in_first_state,GO_Biological_Process,48,Run,3712
